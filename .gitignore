@@ -1,0 +1,19 @@
+# Raw source notes and LaTeX build artifacts
+MessyProblemLists.txt
+docs/
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+*.pdf.bak
+.DS_Store
+Thumbs.db
