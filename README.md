@@ -18,7 +18,7 @@
 
 ### Problem Set
 
-* **[MIT6003_Industrial_Case_Studies.pdf](MIT6003_Industrial_Case_Studies.pdf)**: Complete 13-page problem set with monochrome textbook schematics, exact physical component parameters, and verified analytical checkpoint tables.
+* **[MIT6003_Industrial_Case_Studies.pdf](MIT6003_Industrial_Case_Studies.pdf)**: Complete 14-page problem set with monochrome textbook schematics, exact physical component parameters, and verified analytical checkpoint tables.
 
 ### Coupled Subsystems
 
